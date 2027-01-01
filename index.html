@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2563eb">
+  <title>My To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <p class="eyebrow">A little more focus, every day</p>
+      <h1>My To-Do List</h1>
+      <p class="subtitle">Keep track of what matters and celebrate each step.</p>
+    </header>
+
+    <section class="todo-card" aria-label="To-do list">
+      <form class="task-form" id="task-form">
+        <label class="sr-only" for="task-input">Enter a task</label>
+        <input
+          id="task-input"
+          name="task"
+          type="text"
+          maxlength="200"
+          placeholder="What needs to get done?"
+          autocomplete="off"
+          aria-describedby="form-message"
+          required
+        >
+        <button class="add-button" type="submit">Add task</button>
+      </form>
+
+      <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+
+      <div class="list-heading">
+        <h2>Your tasks</h2>
+        <span class="task-count" id="task-count" aria-live="polite">0 tasks left</span>
+      </div>
+
+      <ul class="task-list" id="task-list" aria-label="Tasks"></ul>
+
+      <p class="empty-state" id="empty-state">
+        <span class="empty-icon" aria-hidden="true">✓</span>
+        <span>Nothing on your list yet.</span>
+        <span>Add a task above to get started.</span>
+      </p>
+
+      <footer class="list-footer">
+        <span id="completion-summary">A fresh start is a good start.</span>
+        <button class="clear-button" id="clear-button" type="button" disabled>Clear all</button>
+      </footer>
+    </section>
+
+    <p class="page-note">Your tasks are saved on this device.</p>
+  </main>
+</body>
+</html>
